@@ -1,0 +1,10 @@
+kit/
+kit.tar.gz
+node_modules/
+out/
+screenshots-raw/
+cdp_screenshot.mjs
+cdp_playtest.mjs
+allowed-domains.txt
+.chrome-profile/
+NOTES.md
